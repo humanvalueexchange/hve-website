@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import { SiteFooter } from "@/components/site-footer";
+import { UmamiAnalytics } from "@/components/umami-analytics";
+import { UmamiEventTracker } from "@/components/umami-event-tracker";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -27,6 +29,8 @@ export default function RootLayout({
       <body>
         {children}
         <SiteFooter />
+        <UmamiAnalytics />
+        <UmamiEventTracker />
       </body>
     </html>
   );
