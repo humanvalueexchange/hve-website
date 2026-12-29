@@ -29,7 +29,7 @@ export function SiteFooter() {
           <Link className="hover:text-white" href="/privacy">Privacy Policy</Link>
           <Link className="hover:text-white" href="/terms">Terms of Use</Link>
           <Link className="hover:text-white" href="/accessibility">Accessibility</Link>
-          <a className="hover:text-white" data-umami-event="general_contact_click" href="mailto:info@hveglobal.ca">Contact HVE</a>
+          <a className="hover:text-white" href="mailto:info@hveglobal.ca">Contact HVE</a>
         </nav>
       </div>
       <div className="mx-auto mt-10 max-w-6xl border-t border-[#365448] pt-5 text-sm text-[#8ea196]">

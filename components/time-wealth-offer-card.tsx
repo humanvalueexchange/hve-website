@@ -21,7 +21,7 @@ export function TimeWealthOfferCard({ offer }: { offer: TimeWealthOffering }) {
           {offer.deliverables.map((deliverable) => <li key={deliverable}>+ {deliverable}</li>)}
         </ul>
       </details>
-      <Link className="mt-auto pt-7 font-semibold text-[#10231e] hover:text-[#b27a32]" data-umami-event="workshop_inquiry_click" href={offer.ctaHref}>
+      <Link className="mt-auto pt-7 font-semibold text-[#10231e] hover:text-[#b27a32]" href={offer.ctaHref}>
         {offer.ctaLabel} →
       </Link>
     </article>

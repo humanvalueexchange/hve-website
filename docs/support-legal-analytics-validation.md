@@ -2,19 +2,19 @@
 
 ## Configuration required from Hans
 
-Umami analytics is disabled until both public environment values are supplied:
+The Umami Cloud public environment values are configured in `.env.example` and in the
+GitHub Actions Pages build:
 
-- `NEXT_PUBLIC_UMAMI_SCRIPT_URL`
-- `NEXT_PUBLIC_UMAMI_WEBSITE_ID`
+- `NEXT_PUBLIC_UMAMI_SCRIPT_URL=https://cloud.umami.is/script.js`
+- `NEXT_PUBLIC_UMAMI_WEBSITE_ID=51fb5bcd-0385-456e-8233-01a5d476eb9e`
 
-Use the Umami Cloud script URL and website ID, or replace both values with the corresponding
-self-hosted Umami values. See `.env.example`.
+Replace both values in the workflow and `.env.example` when migrating to self-hosted Umami.
 
 Before enabling analytics, confirm:
 
 - the Umami Cloud account and data region
 - the desired retention period
-- whether website ID and script URL should be stored as GitHub Actions variables or repository secrets
+- whether the public website ID and script URL should be maintained as GitHub Actions variables
 - the effective date and final jurisdiction for the privacy and terms drafts
 - email retention and deletion practices
 - legal review of the Privacy Policy and Terms of Use
@@ -52,7 +52,7 @@ and does not include telephone numbers or Superion or Marketplace commitments.
 
 ## Known issues
 
-- Umami values are not supplied, so analytics does not run in the current build.
+- Umami Cloud region and retention settings remain unconfirmed.
 - Privacy and terms pages are drafts and require legal and operational confirmation.
 - `npm ci` reported 4 dependency vulnerabilities, including 1 critical and 2 high.
   They are in the existing dependency set and were not upgraded as part of this feature.

@@ -30,7 +30,6 @@ export default function SupportPage() {
             </p>
             <a
               className="mt-7 inline-block rounded-full bg-[#10231e] px-6 py-3 font-semibold text-white transition hover:bg-[#24483a]"
-              data-umami-event="support_contact_click"
               href="mailto:support@hveglobal.ca"
             >
               support@hveglobal.ca

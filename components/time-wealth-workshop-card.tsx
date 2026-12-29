@@ -14,7 +14,7 @@ export function TimeWealthWorkshopCard({ workshop }: { workshop: TimeWealthWorks
           {workshop.focus.map((item) => <li key={item}>+ {item}</li>)}
         </ul>
       </details>
-      <Link className="mt-auto pt-7 font-semibold text-[#10231e] hover:text-[#b27a32]" data-umami-event="workshop_inquiry_click" href={workshop.ctaHref}>
+      <Link className="mt-auto pt-7 font-semibold text-[#10231e] hover:text-[#b27a32]" href={workshop.ctaHref}>
         {workshop.ctaLabel} →
       </Link>
     </article>

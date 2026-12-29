@@ -19,6 +19,9 @@ jobs:
   build:
     name: Build static website
     runs-on: ubuntu-latest
+    env:
+      NEXT_PUBLIC_UMAMI_SCRIPT_URL: https://cloud.umami.is/script.js
+      NEXT_PUBLIC_UMAMI_WEBSITE_ID: 51fb5bcd-0385-456e-8233-01a5d476eb9e
 
     steps:
       - name: Checkout repository
