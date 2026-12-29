@@ -14,7 +14,7 @@ export default function PrivacyPage() {
           <p className="text-sm font-semibold uppercase tracking-[0.28em] text-[#d7a85b]">Draft for review</p>
           <h1 className="mt-6 text-5xl font-semibold leading-tight tracking-tight sm:text-6xl">Privacy Policy</h1>
           <p className="mt-8 text-lg leading-8 text-[#d7ded8]">
-            Effective date: to be confirmed. HVE Global LTD is the entity responsible for this website.
+            Effective date: December 29, 2027. HVE Global LTD is the entity responsible for this website.
           </p>
         </div>
       </section>
