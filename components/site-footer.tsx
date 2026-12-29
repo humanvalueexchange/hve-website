@@ -25,6 +25,10 @@ export function SiteFooter() {
             Start here
           </Link>
           <Link className="hover:text-white" href="/life-os">HVE Life OS — Future Vision</Link>
+          <Link className="hover:text-white" href="/support">Support</Link>
+          <Link className="hover:text-white" href="/privacy">Privacy Policy</Link>
+          <Link className="hover:text-white" href="/terms">Terms of Use</Link>
+          <Link className="hover:text-white" href="/accessibility">Accessibility</Link>
           <a className="hover:text-white" href="mailto:info@hveglobal.ca">Contact HVE</a>
         </nav>
       </div>
